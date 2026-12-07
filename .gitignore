@@ -1,0 +1,15 @@
+# Excel çalışma dosyaları (teslim Pumble'dan)
+*.xlsx
+~$*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Çözüm — repo'ya GİTMEZ
+_solution/
+
+# Misc
+*.log
